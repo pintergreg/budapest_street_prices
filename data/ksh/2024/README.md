@@ -1,0 +1,2 @@
+- downloaded from: https://www.ksh.hu/s/ingatlanadattar/adattar?year=2024&ter=01
+- CC-BY 4.0, [Hungarian Central Statistical Office](https://www.ksh.hu/copyright_eng)
